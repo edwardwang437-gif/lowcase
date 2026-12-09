@@ -11,7 +11,7 @@
 - **Latar Belakang Pendiri**: Lulusan jurusan Pemasaran dan Manajemen Distribusi yang akrab dipanggil "Tree Bro" oleh rekan-rekannya.
 
 ## Filosofi Merek
-1. **Daya Tahan & Pengapresiasian (Durability & Companionship)**: Pakaian dirancang untuk mendampingi kehidupan sehari-hari dan pertumbuhan penggunanya.
+1. **Daya Tahan & Pengapresiasian (Durability & Companionship)**: Pakaian dirancang untuk mendampingi kehidupan sehari-hari.
 2. **Buatan Lokal Taiwan (Made in Taiwan)**: Seluruh pakaian diproduksi oleh pabrik konveksi lokal di Taiwan.
-3. **Material Ramah Lingkungan (Thoughtful Materials)**: Menggunakan katun organik dan bahan daur ulang sebagai fokus material utama.
-4. **Memperpanjang Usia Pakaian (Extending Garment Life)**: Menyediakan layanan tukar baju bekas berpotongan NT$100 dan layanan gratis potong panjang celana.
+3. **Material Ramah Lingkungan (Thoughtful Materials)**: Menggunakan katun organik dan bahan daur ulang.
+4. **Memperpanjang Usia Pakaian (Extending Garment Life)**: Layanan tukar baju bekas berpotongan NT$100 dan gratis potong panjang celana.
